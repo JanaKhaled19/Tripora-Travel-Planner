@@ -1,0 +1,131 @@
+admin.html <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Tripora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar (admin only) -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Tripora Admin</h2>
+
+            <div class="nav-links">
+                <a href="admin.html">Dashboard</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#activities">Activities</a>
+                <a href="#users">Users</a>
+            </div>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn" id="logout">Logout</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Dashboard Header -->
+        <section class="admin-header">
+            <h1>Admin Dashboard</h1>
+            <p>Manage Tripora's destinations, activities, prices, and users.</p>
+        </section>
+
+        <!-- Dashboard Statistics -->
+        <section class="admin-stats">
+
+            <div class="stat-card">
+                <h3>Total Destinations</h3>
+                <p id="stat-destinations">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Users</h3>
+                <p id="stat-users">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Saved Trips</h3>
+                <p id="stat-trips">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Activities</h3>
+                <p id="stat-activities">0</p>
+            </div>
+
+        </section>
+
+        <!-- Manage Destinations -->
+        <section class="admin-section" id="destinations">
+
+            <h2>Manage Destinations</h2>
+
+            <button type="button" id="add-destination">+ Add New Destination</button>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Destination</th>
+                        <th>Country</th>
+                        <th>Category</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="destinations-body"></tbody>
+            </table>
+
+        </section>
+
+        <!-- Manage Activities -->
+        <section class="admin-section" id="activities">
+
+            <h2>Manage Activities &amp; Places</h2>
+
+            <button type="button" id="add-activity">+ Add New Activity</button>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Activity</th>
+                        <th>Destination</th>
+                        <th>Estimated Cost</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="activities-body"></tbody>
+            </table>
+
+        </section>
+
+        <!-- Manage Users -->
+        <section class="admin-section" id="users">
+
+            <h2>Manage Users</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>User Name</th>
+                        <th>Email</th>
+                        <th>Role</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="users-body"></tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tripora. All Rights Reserved.</p>
+    </footer>
+
+    <script src="admin.js" defer></script>
+</body>
+</html>                              admin.js       // ---------- helpers ----------

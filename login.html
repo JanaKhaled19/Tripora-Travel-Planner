@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Tripora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Tripora</h2>
+
+            <button class="menu-toggle" aria-label="Toggle navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="planner.html">Plan a Trip</a>
+                <a href="my-trips.html">My Trips</a>
+            </div>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="signup-btn">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="auth-page">
+        <div class="auth-card">
+
+            <div class="auth-tabs">
+                <a href="login.html" class="active">Login</a>
+                <a href="register.html">Sign Up</a>
+            </div>
+
+            <h1>Welcome back</h1>
+            <p class="auth-subtitle">Login to continue planning your journey.</p>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+
+                <div class="form-options">
+                    <label class="remember">
+                        <input type="checkbox" name="remember"> Remember me
+                    </label>
+                    <a href="#">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="auth-btn">Login</button>
+            </form>
+
+            <p class="auth-switch">
+                Don't have an account?
+                <a href="register.html">Sign up</a>
+            </p>
+
+        </div>
+    </main>
+
+    <script src="login.js" defer></script>
+    <script src="script.js" defer></script>
+
+</body>
+</html>

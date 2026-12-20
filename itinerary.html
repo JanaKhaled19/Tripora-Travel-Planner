@@ -1,0 +1,96 @@
+itinerary.html <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Itinerary - Tripora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Tripora</h2>
+
+            <button class="menu-toggle" aria-label="Toggle navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="planner.html">Plan a Trip</a>
+                <a href="my-trips.html">My Trips</a>
+            </div>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="signup-btn">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="itinerary-header">
+            <h1>Your Trip Itinerary</h1>
+            <p>Your journey through Egypt, organized day by day.</p>
+        </section>
+
+        <section class="trip-summary">
+            <h2>Trip Summary</h2>
+            <div class="summary-grid">
+                <div class="summary-card">
+                    <h3>Destination</h3>
+                    <p id="s-destination"></p>
+                </div>
+                <div class="summary-card">
+                    <h3>Duration</h3>
+                    <p id="s-days"></p>
+                </div>
+                <div class="summary-card">
+                    <h3>Budget</h3>
+                    <p id="s-budget"></p>
+                </div>
+                <div class="summary-card">
+                    <h3>Estimated Cost</h3>
+                    <p id="s-cost"></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="daily-itinerary">
+            <h2>Daily Plan</h2>
+            <div id="days-list"></div>
+        </section>
+
+        <section class="cost-section">
+            <h2>Estimated Budget Breakdown</h2>
+            <div class="cost-card">
+                <p>Accommodation: <strong id="c-acc"></strong></p>
+                <p>Food: <strong id="c-food"></strong></p>
+                <p>Transportation: <strong id="c-trans"></strong></p>
+                <p>Activities: <strong id="c-act"></strong></p>
+                <hr>
+                <h3>Total: <span id="c-total"></span></h3>
+                <p id="c-remaining"></p>
+            </div>
+        </section>
+
+        <div class="itinerary-actions">
+            <a href="planner.html">Edit Trip</a>
+            <!-- TEMPORARY: replace with a request to the Java backend that saves the trip. -->
+            <a href="my-trips.html" id="save-trip">Save Trip</a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tripora. All Rights Reserved.</p>
+    </footer>
+
+    <script src="itinerary.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>

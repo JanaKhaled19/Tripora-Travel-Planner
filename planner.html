@@ -1,0 +1,109 @@
+planner.html <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan a Trip - Tripora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Tripora</h2>
+
+            <button class="menu-toggle" aria-label="Toggle navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="planner.html">Plan a Trip</a>
+                <a href="my-trips.html">My Trips</a>
+            </div>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="signup-btn">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="planner-header">
+            <h1>Plan Your Perfect Trip</h1>
+            <p>Tell us what you love, and let Tripora help you plan your journey.</p>
+        </section>
+
+        <section class="planner-container">
+
+            <form id="tripForm">
+
+                <h2>Trip Details</h2>
+
+                <label for="destination">Choose Your Destination</label>
+                <select id="destination" name="destination" required>
+                    <option value="">Select a destination</option>
+                    <option value="Cairo">Cairo</option>
+                    <option value="Luxor">Luxor</option>
+                    <option value="Aswan">Aswan</option>
+                    <option value="Alexandria">Alexandria</option>
+                    <option value="Sharm El Sheikh">Sharm El Sheikh</option>
+                    <option value="Dahab">Dahab</option>
+                    <option value="Siwa">Siwa</option>
+                </select>
+
+                <label for="budget">Your Budget (EGP)</label>
+                <input type="number" id="budget" name="budget"
+                       placeholder="Enter your budget" min="1" required>
+
+                <label for="days">Number of Days</label>
+                <input type="number" id="days" name="days"
+                       placeholder="How many days?" min="1" required>
+
+                <h3>What Are You Interested In?</h3>
+
+                <div class="interests">
+                    <label>
+                        <input type="checkbox" name="interests" value="History">
+                        History &amp; Culture
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interests" value="Beach">
+                        Beaches &amp; Relaxation
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interests" value="Nature">
+                        Nature &amp; Adventure
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interests" value="Cities">
+                        Cities &amp; Shopping
+                    </label>
+                </div>
+
+                <p id="form-error" style="color:red;"></p>
+
+                <button type="submit">Generate My Trip</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tripora. All Rights Reserved.</p>
+    </footer>
+
+    <script src="planner.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>

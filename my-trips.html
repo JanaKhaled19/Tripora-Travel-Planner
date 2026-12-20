@@ -1,0 +1,54 @@
+my-trips.html    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Trips - Tripora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Tripora</h2>
+
+            <button class="menu-toggle" aria-label="Toggle navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="planner.html">Plan a Trip</a>
+                <a href="my-trips.html">My Trips</a>
+            </div>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="signup-btn">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="my-trips-header">
+            <h1>My Trips</h1>
+            <p>All your planned adventures in one place.</p>
+            <a href="planner.html">+ Plan a New Trip</a>
+        </section>
+
+        <section class="saved-trips" id="trips-list"></section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tripora. All Rights Reserved.</p>
+    </footer>
+
+    <script src="my-trips.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
